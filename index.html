@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Brand Flipbook</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="book-shell">
+        <main class="flipbook-stage">
+            <div id="flipbook" class="flipbook">
+            <section class="page page--cover" aria-label="Cover">
+                    <div class="page__inner">
+                        <div class="cover-monogram" aria-hidden="true">LB</div>
+                        <h1 class="cover-title">Leaven &amp; Bloom</h1>
+                    <p class="cover-tagline">Morning light. Honest craft. Shared warmth.</p>
+                </div>
+            </section>
+
+            <section class="page page--welcome" data-page="1" aria-label="Welcome manifesto">
+                <div class="page__inner">
+                    <p class="eyebrow">Welcome</p>
+                    <h2>Our ovens never sleep</h2>
+                    <p>Leaven &amp; Bloom is a neighborhood bakery devoted to patient fermentation, stone-milled grains, and the people who gather around our tables. Every loaf begins with locally grown grain, milled just hours before mixing, and every pastry is folded by hand in the soft light of dawn. We bake slowly so your mornings can feel unrushed, welcoming you with warmth, linen, and the fragrance of fresh butter.</p>
+                </div>
+            </section>
+
+            <section class="page page--location" data-page="2" aria-label="Location and hours">
+                <div class="page__inner">
+                    <div class="location-info">
+                        <p class="eyebrow">Find us</p>
+                        <h2>At the corner of Market &amp; Willow</h2>
+                        <p>1431 Willow Market Lane<br>Old Town District, Riverford</p>
+                        <dl class="location-meta">
+                            <div>
+                                <dt>Hours</dt>
+                                <dd>Tue–Fri &nbsp;7a–4p<br>Sat–Sun 8a–3p</dd>
+                            </div>
+                            <div>
+                                <dt>Contact</dt>
+                                <dd>(406) 555-0183<br><a href="mailto:hello@leavenbloom.com">hello@leavenbloom.com</a></dd>
+                            </div>
+                        </dl>
+                        <p class="location-note">Streetcar Line 2 stops half a block away. Parking lot across Market Ave.</p>
+                    </div>
+                    <figure class="location-map">
+                        <img src="assets/images/map.svg" alt="Stylized map showing Leaven &amp; Bloom on Willow Market Lane">
+                    </figure>
+                </div>
+            </section>
+
+            <section class="page page--hero-image" data-page="3" aria-label="Exterior photograph">
+                <figure class="full-height-image">
+                    <img src="assets/images/exterior.jpg" alt="Leaven &amp; Bloom bakery exterior with morning sunlight across the facade">
+                    <figcaption>Morning sun over our Market Lane storefront.</figcaption>
+                </figure>
+            </section>
+
+            <section class="page page--mosaic" data-page="4" aria-label="Interior atmosphere">
+                <div class="page__inner">
+                    <div class="mosaic">
+                        <figure>
+                            <img src="assets/images/interior-atmosphere.jpg" alt="Guests sharing breakfast inside the bakery">
+                        </figure>
+                        <figure>
+                            <img src="assets/images/interior-detail.jpg" alt="Pastries and coffee arranged on a marble counter">
+                        </figure>
+                    </div>
+                    <div class="mosaic-caption">
+                        <h2>Light, linen, laughter</h2>
+                        <p>Sun-washed walls, communal tables, and the quiet clink of ceramics. Our space is designed for long conversations and second cups.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page page--full-bleed" data-page="5" aria-label="Signature sourdough hero">
+                <figure>
+                    <img src="assets/images/sourdough.jpg" alt="Close-up of signature sourdough boule with deep scoring">
+                    <figcaption>The Hearth Loaf — malted wheat, toasted barley, five-day ferment. $9</figcaption>
+                </figure>
+            </section>
+
+            <section class="page page--process" data-page="6" aria-label="Craft process">
+                <div class="page__inner">
+                    <h2>The patient craft</h2>
+                    <div class="process-grid">
+                        <figure>
+                            <img src="assets/images/process-grain.jpg" alt="Hands sifting freshly milled flour">
+                            <figcaption>Stone-milled grains sifted moments before mixing.</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/images/process-dough.jpg" alt="Baker laminating dough with butter">
+                            <figcaption>Butter layered at 4 a.m., folded until silk-thin.</figcaption>
+                        </figure>
+                    </div>
+                    <p class="process-note">Each batch rests in hand-thrown bannetons, swaddled in linen and patience.</p>
+                </div>
+            </section>
+
+            <section class="page page--team" data-page="7" aria-label="Team members">
+                <div class="page__inner">
+                    <h2>The makers</h2>
+                    <ul class="team-grid">
+                        <li>
+                            <figure>
+                                <img src="assets/images/team-amelia.jpg" alt="Head baker Amelia smiling in the kitchen">
+                                <figcaption><strong>Amelia Reyes</strong><span>Head baker, fermentation devotee</span></figcaption>
+                            </figure>
+                        </li>
+                        <li>
+                            <figure>
+                                <img src="assets/images/team-marcus.jpg" alt="Coffee director Marcus steaming milk">
+                                <figcaption><strong>Marcus Finn</strong><span>Coffee director, seasonal pairings</span></figcaption>
+                            </figure>
+                        </li>
+                        <li>
+                            <figure>
+                                <img src="assets/images/team-pia.jpg" alt="Pastry chef Pia laughing behind the counter">
+                                <figcaption><strong>Pia Laurent</strong><span>Pastry chef, lamination whisperer</span></figcaption>
+                            </figure>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="page page--quote" data-page="8" aria-label="Community testimonials">
+                <div class="page__inner">
+                    <p class="eyebrow">Community</p>
+                    <blockquote>
+                        “The kind of place you stumble into once and instantly decide to make a tradition.”
+                    </blockquote>
+                    <p class="cite">— Sloane H., Saturday regular</p>
+                    <figure>
+                        <img src="assets/images/community.jpg" alt="Guests gathered at a communal table sharing pastries">
+                        <figcaption>Neighbors linger over cardamom buns and conversation.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="page page--seasonal" data-page="9" aria-label="Seasonal spotlight">
+                <div class="page__inner">
+                    <p class="eyebrow">Seasonal Spotlight</p>
+                    <h2>Meyer Lemon Almond Torte</h2>
+                    <p>A celebration of late-winter citrus with toasted almond frangipane, honey crème fraîche, and candied peel. Available weekends while the harvest lasts.</p>
+                    <p class="seasonal-price">Whole $36 &nbsp;|&nbsp; Slice $6</p>
+                    <figure>
+                        <img src="assets/images/seasonal-cake.jpg" alt="Meyer lemon almond cake dusted with powdered sugar">
+                    </figure>
+                </div>
+            </section>
+
+            <section class="page page--menu" data-page="10" aria-label="Menu vignette">
+                <div class="page__inner">
+                    <figure class="menu-hero">
+                        <img src="assets/images/croissant.jpg" alt="Sea salt croissants stacked on a tray">
+                        <figcaption>Sea Salt Croissant — layered at dawn, served warm. $4.50</figcaption>
+                    </figure>
+                    <h2>Morning Icons</h2>
+                    <ul class="menu-grid">
+                        <li>
+                            <h3>Sea Salt Croissant</h3>
+                            <p>Hand-laminated layers with cultured butter.</p>
+                            <span>$4.50</span>
+                        </li>
+                        <li>
+                            <h3>Hearth Loaf</h3>
+                            <p>72-hour ferment, toasted barley syrup finish.</p>
+                            <span>$9</span>
+                        </li>
+                        <li>
+                            <h3>Cardamom Morning Bun</h3>
+                            <p>Orange blossom glaze, raw sugar crunch.</p>
+                            <span>$5</span>
+                        </li>
+                        <li>
+                            <h3>Seasonal Tartine</h3>
+                            <p>Whipped ricotta, market fruit, garden herbs.</p>
+                            <span>$8</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="page page--back" aria-label="Back cover">
+                <div class="page__inner">
+                    <h2>Thank you</h2>
+                    <p>Follow our daily bakes and happenings.</p>
+                    <ul class="back-links">
+                        <li><span>Instagram</span> @leavenandbloom</li>
+                        <li><span>Website</span> leavenbloom.com</li>
+                        <li><span>Ordering</span> Order ahead via the QR code.</li>
+                    </ul>
+                    <div class="qr-placeholder">
+                        <img src="My_QR_Code_1-1024.jpeg" alt="QR code linking to Leaven &amp; Bloom online ordering">
+                    </div>
+                </div>
+            </section>
+        </div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
